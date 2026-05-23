@@ -1,1 +1,2 @@
 thirdfile
+this is the second file
